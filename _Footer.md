@@ -1,1 +1,1 @@
-ask freely via ksmatejak@gmail.com
+ask me freely via ksmatejak@gmail.com
