@@ -1,1 +1,1 @@
-welcome
+Shreds of various information that can be helpful by learning programming.
