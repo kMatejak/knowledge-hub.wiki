@@ -1,7 +1,7 @@
 ### Deterministic Python code formatting  
 
 Why?   
-That enforces an identical style of written code for every programmer in the team :nerd_face: :. And also teaches thinking in CleanCode mode (or not, not everyone has to - but the code enters the repo clean, beautiful :unicorn:).  
+That enforces an identical style of written code for every programmer in the team :nerd_face:. And also teaches thinking in CleanCode mode (or not, not everyone has to - but the code enters the repo clean, beautiful :unicorn:).  
   
 1. Instalation (one command line, global instalation)  
 https://black.readthedocs.io/en/latest/installation_and_usage.html#installation  
